@@ -1,4 +1,4 @@
-We created a CleanSlate theme that contains a new set of  brand patterns. These patterns can be added to individual pages dynamically through CleanSlate. This eliminates the need to create a new theme for new projects. 
+We created a CleanSlate theme that contains a new set of [brand patterns](http://patterns.wvu.edu/). These patterns can be added to individual pages dynamically through CleanSlate. This eliminates the need to create a new theme for new projects. 
 
 To use the Super Theme, select the "University Relations: Super Theme" theme in your site properties. You can make cool sites like this [demo site](http://supertheme.sandbox.wvu.edu/). This [page shows](http://supertheme.sandbox.wvu.edu/demo) all of the available patterns.
 
