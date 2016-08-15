@@ -1,1 +1,1 @@
-Test.
+You can customize page thumbnails to use on Twitter Cards and Facebook posts when sharing. Upload your thumbnail image and label the image with the page slug and a ```-thumbnail``` suffix. For example, if your page is named "About Us" and the slug is "about-us", label the thumbnails with ```about-us-thumbnail```.
