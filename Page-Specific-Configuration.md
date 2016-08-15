@@ -8,7 +8,7 @@ Below is a list of available patterns for each slot. Use these in each page's cu
 
 ```slot_01``` - ```slot_07```:
 
-```lede```
+```lede```,
 
 ```actionHero```
 
