@@ -32,11 +32,11 @@ Here are the available options:
 
 Any pattern that grabs content dynamically e.g. profiles, adverts, featurettes, and calendar, can be dropped into an editable region within a main, sidebar, or anytych panel. For example, let's say I want to have a triptych and in one of those panels I want to display profiles. I can use the Radius snippet to do so. Just use the following radius partials to accomplish this:
 
-```<r:partial name="custom-patterns/so-agendaAnywhere" />```
-```<r:partial name="custom-patterns/so-calendarAnywhere" />```
-```<r:partial name="custom-patterns/so-directoryAnywhere" />```
-```<r:partial name="custom-patterns/so-featurettesAnywhere" />```
-```<r:partial name="custom-patterns/so-profilesAnywhere" />```
+* ```<r:partial name="custom-patterns/so-agendaAnywhere" />```
+* ```<r:partial name="custom-patterns/so-calendarAnywhere" />```
+* ```<r:partial name="custom-patterns/so-directoryAnywhere" />```
+* ```<r:partial name="custom-patterns/so-featurettesAnywhere" />```
+* ```<r:partial name="custom-patterns/so-profilesAnywhere" />```
 
 **NOTE:** It is important that you do not use a normal partial that contains an editable region. For example, use ```so-calendarAnywhere``` partial, not ```so-calendar```. Adding a partial that contains an editable region to an editable region will cause your page to break and you will have to rebuild it.
 
