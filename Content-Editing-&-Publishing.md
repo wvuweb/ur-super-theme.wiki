@@ -1,4 +1,4 @@
-Below is a list of available patterns and a brief description of each. You can view an example of each pattern here. In Edit Mode, each pattern contains additional instructions for use. For those not listed here, see the instructions when viewing in Edit Mode. 
+Below is a list of available patterns and a brief description of each. You can view an example of each pattern [here](http://supertheme.sandbox.wvu.edu/demo). In Edit Mode, each pattern contains additional instructions for use. For those not listed here, see the instructions when viewing in Edit Mode. 
 
 ## WVU Masthead
 
