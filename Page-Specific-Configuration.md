@@ -9,27 +9,49 @@ Below is a list of available patterns for each slot. Use these in each page's cu
 ```slot_01``` - ```slot_07```:
 
 ```lede```
+
 ```actionHero```
+
 ```actionHeroSitewide```
+
 ```anytych```
+
 ```anytych2```
+
 ```anytych3```
+
 ```anytych4```
+
 ```anytychSitewide```
+
 ```backpage```
+
 ```featurettes```
+
 ```featurettes2```
+
 ```video```
+
 ```videoSitewide```
+
 ```testimonial```
+
 ```profiles```
+
 ```adverts```
+
 ```calendar```
+
 ```calendarManual```
+
 ```quicklinks```
+
 ```quicklinksSitewide```
+
 ```twitter```
+
 ```social```
+
 ```superNav```
 
 **NOTE:** Do not use a pattern more than once on your page. Certain patterns allow for multiple instances. For example, if you need two anytychs, use anytych and anytych2.
