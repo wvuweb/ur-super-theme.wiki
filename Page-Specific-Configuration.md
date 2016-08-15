@@ -38,7 +38,7 @@ Any pattern that grabs content dynamically e.g. profiles, adverts, featurettes, 
 ```<r:partial name="custom-patterns/so-featurettesAnywhere" />```
 ```<r:partial name="custom-patterns/so-profilesAnywhere" />```
 
-**NOTE:** It is important that you do not use a normal partial that contains an editable region. For example, use so-calendarAnywhere partial, not so-calendar. Adding a partial that contains an editable region to an editable region will cause your page to break and you will have to rebuild it.
+**NOTE:** It is important that you do not use a normal partial that contains an editable region. For example, use ```so-calendarAnywhere``` partial, not ```so-calendar```. Adding a partial that contains an editable region to an editable region will cause your page to break and you will have to rebuild it.
 
 ## Page Meta
 
