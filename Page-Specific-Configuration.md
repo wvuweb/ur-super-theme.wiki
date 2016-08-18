@@ -4,7 +4,7 @@ In the custom data for each page, there are 7 “slots,” each designated to ho
 
 Below is a list of available patterns for each slot. Use these in each page's custom data tab in the ```slot_1```, ```slot_2```, etc. fields. The ```frontpage``` template has 7 slots e.g. slot_1 - slot_7. The ```backpage``` template has ```slot_01``` - ```slot_03``` above the main body and ```slot_04``` - ```slot_07``` after. Those with a ```Sitewide``` suffix have editable regions that are shared content.
 
-```hero```: If you just want to use the regular hero, leave this blank. If you want to use the Admin Hero, type ```hero admin``` (if you don't want to use a hero, just type anything else here e.g. ```false```)
+```hero```: If you just want to use the regular hero, leave this blank. If you want to use the Admin Hero, type ```admin``` (if you don't want to use a hero, just type anything else here e.g. ```false```)
 
 ```slot_01``` - ```slot_07```: ```lede```, ```actionHero```, ```actionHeroSitewide```, ```anytych```, ```anytych2```, ```anytych3```, ```anytych4```, ```anytychSitewide```, ```backpage```, ```featurettes```, ```featurettes2```, ```video```, ```videoSitewide```, ```testimonial```, ```profiles```, ```adverts```, ```calendar```, ```calendarManual```, ```quicklinks```, ```quicklinksSitewide```, ```twitter```, ```social```, ```superNav```
 
