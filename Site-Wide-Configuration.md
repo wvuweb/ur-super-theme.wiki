@@ -14,7 +14,7 @@ NOTE: If you have a custom wordmark, just upload the wordmark and label it with 
 
 ```nav```: Sets which type of navigation your site will have. For a normal nav, type ```nav```. To activate dropdown menus on your main navigation type in ```nav_dropdowns```.
 
-```calendar_feed```: Allows you to specify a feed from the  WVU Calendar and pull in events using the calendar pattern. This feed will be the default calendar feed whenever you use the ```calendar``` partial. You can overwrite this feed by defining another feed on a page-by-page basis. Just use the ```calendar_page_feed``` page attribute. See Jay Allen to get your own feed. The code will look something like this:  
+```calendar_feed```: Allows you to specify a feed from the  WVU Calendar and pull in events using the calendar pattern. This feed will be the default calendar feed whenever you use the ```calendar``` partial. You can overwrite this feed by defining another feed on a page-by-page basis. Just use the ```calendar_feed_page``` page attribute. See Jay Allen to get your own feed. The code will look something like this:  
 
 https://cal.wvu.edu/EventListSyndicator.aspx?type=N&number=6&category=67-0&ihc=y&expire=N&adpid=21&nem=No+events+are+available+that+match+your+request&sortorder=ASC
 
