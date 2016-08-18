@@ -8,7 +8,7 @@ Below is a list of available patterns for each slot. Use these in each page's cu
 
 ```slot_01``` - ```slot_07```: ```lede```, ```actionHero```, ```actionHeroSitewide```, ```anytych```, ```anytych2```, ```anytych3```, ```anytych4```, ```anytychSitewide```, ```backpage```, ```featurettes```, ```featurettes2```, ```video```, ```videoSitewide```, ```testimonial```, ```profiles```, ```adverts```, ```calendar```, ```calendarManual```, ```quicklinks```, ```quicklinksSitewide```, ```twitter```, ```social```, ```superNav```
 
-**NOTE:** Do not use a pattern more than once on your page. Certain patterns allow for multiple instances. For example, if you need two anytychs, use anytych and anytych2.
+**NOTE:** Do not use a pattern more than once on your page. Certain patterns allow for multiple instances. They are designated with a number at the end in the list above e.g. ```anytych2``` and ```featurettes2```. For example, if you need two anytychs, use ```anytych``` and ```anytych2```.
 
 Testimonials, Staff Directory, Profiles, Advertisements, Sub-features
 
@@ -30,7 +30,7 @@ Here are the available options:
 
 ```calendar_feed_page```: Use this if you want a page-specific calendar feed, as opposed to the sitewide feed (defined in the site settings).
 
-Any pattern that grabs content dynamically e.g. profiles, adverts, featurettes, and calendar, can be dropped into an editable region within a main, sidebar, or anytych panel. For example, let's say I want to have a triptych and in one of those panels I want to display profiles. I can use the Radius snippet to do so. Just use the following radius partials to accomplish this:
+Any pattern that grabs content dynamically e.g. profiles, adverts, featurettes, and calendar, can be dropped into an editable region within a main, sidebar, or anytych panel. For example, let's say I want to have a triptych and in one of those panels I want to display profiles. I can use the [Radius snippet](http://cleanslatecms.wvu.edu/how-to/content-publishing/advanced-editing/snippets/radius-snippet) to do so. Just use the following radius partials to accomplish this:
 
 * ```<r:partial name="custom-patterns/so-agendaAnywhere" />```
 * ```<r:partial name="custom-patterns/so-calendarAnywhere" />```
@@ -38,7 +38,7 @@ Any pattern that grabs content dynamically e.g. profiles, adverts, featurettes, 
 * ```<r:partial name="custom-patterns/so-featurettesAnywhere" />```
 * ```<r:partial name="custom-patterns/so-profilesAnywhere" />```
 
-**NOTE:** It is important that you do not use a normal partial that contains an editable region. For example, use ```so-calendarAnywhere``` partial, not ```so-calendar```. Adding a partial that contains an editable region to an editable region will cause your page to break and you will have to rebuild it.
+**NOTE:** It is important that you do not use a partial that contains an editable region. For example, use ```so-calendarAnywhere``` partial, not ```so-calendar``` because ```so-calendar``` contains an editable header region. You can only use the partials listed above within an editable region. Adding a partial that contains an editable region to an editable region will cause your page to break and you will have to rebuild it.
 
 ## Page Meta
 
