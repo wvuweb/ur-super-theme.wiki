@@ -30,14 +30,14 @@ Here are the available options:
 
 ```calendar_feed_page```: Use this if you want a page-specific calendar feed, as opposed to the sitewide feed (defined in the site settings).
 
-<code>
+<pre>
 &lt;script type="text/javascript"&gt;
     ActiveData.Events(
         "https://calendar.wvu.edu/handlers/query.ashx?id=97c857fee08a4e54978cda2e18491d2e&tenant=&site=academic",
         function (response) {$("#cal").append(response.data);}
     );
-&lt;/script&rt;
-</code>
+&lt;/script&gt;
+</pre>
 
 Make sure the ID in the Javascript is #cal.
 
