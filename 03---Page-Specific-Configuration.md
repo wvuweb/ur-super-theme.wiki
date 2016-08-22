@@ -30,6 +30,17 @@ Here are the available options:
 
 ```calendar_feed_page```: Use this if you want a page-specific calendar feed, as opposed to the sitewide feed (defined in the site settings).
 
+<code>
+&lt;script type="text/javascript"&gt;
+    ActiveData.Events(
+        "https://calendar.wvu.edu/handlers/query.ashx?id=97c857fee08a4e54978cda2e18491d2e&tenant=&site=academic",
+        function (response) {$("#cal").append(response.data);}
+    );
+&lt;/script&rt;
+</code>
+
+Make sure the ID in the Javascript is #cal.
+
 Any pattern that grabs content dynamically e.g. profiles, adverts, featurettes, and calendar, can be dropped into an editable region within a main, sidebar, or anytych panel. For example, let's say I want to have a triptych and in one of those panels I want to display profiles. I can use the [Radius snippet](http://cleanslatecms.wvu.edu/how-to/content-publishing/advanced-editing/snippets/radius-snippet) to do so. Just use the following radius partials to accomplish this:
 
 * ```<r:partial name="custom-patterns/so-agendaAnywhere" />```
