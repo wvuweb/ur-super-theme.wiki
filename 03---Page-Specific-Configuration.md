@@ -44,7 +44,7 @@ Make sure the ID in the Javascript is #cal.
 Any pattern that grabs content dynamically e.g. profiles, adverts, featurettes, and calendar, can be dropped into an editable region within a main, sidebar, or anytych panel. For example, let's say I want to have a triptych and in one of those panels I want to display profiles. I can use the [Radius snippet](http://cleanslatecms.wvu.edu/how-to/content-publishing/advanced-editing/snippets/radius-snippet) to do so. Just use the following radius partials to accomplish this:
 
 * ```<r:partial name="custom-patterns/so-agendaAnywhere" />```
-* ```<r:partial name="custom-patterns/so-calendarAnywhere" />```
+* ```<r:partial name="custom-patterns/so-calendar2Anywhere" />```
 * ```<r:partial name="custom-patterns/so-directoryAnywhere" />```
 * ```<r:partial name="custom-patterns/so-featurettesAnywhere" />```
 * ```<r:partial name="custom-patterns/so-profilesAnywhere" />```
