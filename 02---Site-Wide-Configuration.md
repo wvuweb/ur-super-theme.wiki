@@ -16,14 +16,14 @@ NOTE: If you have a custom wordmark, just upload the wordmark and label it with 
 
 ```calendar_feed```: Allows you to specify a feed from the  WVU Calendar and pull in events using the calendar pattern. This feed will be the default calendar feed whenever you use the ```calendar-2``` partial. You can overwrite this feed by defining another feed on a page-by-page basis. Just use the ```calendar_feed_page``` page attribute. See Jay Allen to get your own feed. The code will look something like this:  
 
-<code>
+<pre>
 &lt;script type="text/javascript"&gt;
     ActiveData.Events(
         "https://calendar.wvu.edu/handlers/query.ashx?id=97c857fee08a4e54978cda2e18491d2e&tenant=&site=academic",
         function (response) {$("#cal").append(response.data);}
     );
 &lt;/script&rt;
-</code>
+</pre>
 
 Make sure the ID in the Javascript is #cal.
 
