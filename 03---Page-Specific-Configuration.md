@@ -28,7 +28,7 @@ Here are the available options:
 
 ```featurettes_id```: The ID of the parent page for advertisements. The child pages use the Advertisements template. 
 
-```calendar_feed_page```: Use this if you want a page-specific calendar feed, as opposed to the sitewide feed (defined in the site settings).
+```calendar_feed_page```: Use this if you want a page-specific calendar feed, as opposed to the sitewide feed (defined in the site settings). This allows you to specify a feed from the WVU Calendar and pull in events using the calendar pattern. This feed will be the default calendar feed whenever you use the ```calendar-2``` partial. If you want to set up a feed that will be used on the entire site, use the ```calendar_feed``` attribute in the site settings instead. See Jay Allen to get your own feed. The code will look something like this:
 
 <pre>
 &lt;script type="text/javascript"&gt;
