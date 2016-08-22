@@ -41,16 +41,6 @@ Here are the available options:
 
 Make sure the ID in the Javascript is #cal.
 
-Any pattern that grabs content dynamically e.g. profiles, adverts, featurettes, and calendar, can be dropped into an editable region within a main, sidebar, or anytych panel. For example, let's say I want to have a triptych and in one of those panels I want to display profiles. I can use the [Radius snippet](http://cleanslatecms.wvu.edu/how-to/content-publishing/advanced-editing/snippets/radius-snippet) to do so. Just use the following radius partials to accomplish this:
-
-* ```<r:partial name="custom-patterns/so-agendaAnywhere" />```
-* ```<r:partial name="custom-patterns/so-calendar2Anywhere" />```
-* ```<r:partial name="custom-patterns/so-directoryAnywhere" />```
-* ```<r:partial name="custom-patterns/so-featurettesAnywhere" />```
-* ```<r:partial name="custom-patterns/so-profilesAnywhere" />```
-
-**NOTE:** It is important that you do not use a partial that contains an editable region. For example, use ```so-calendarAnywhere``` partial, not ```so-calendar``` because ```so-calendar``` contains an editable header region. You can only use the partials listed above within an editable region. Adding a partial that contains an editable region to an editable region will cause your page to break and you will have to rebuild it.
-
 ## Page Meta
 
 Each page has a page meta section when viewing in Edit Mode. Here is where you can specify a description, URL, or thumbnail image that gets pulled in when you want to grab data from this page and pull it into a pattern elsewhere.
