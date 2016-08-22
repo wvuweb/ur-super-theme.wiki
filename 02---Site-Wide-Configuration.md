@@ -22,7 +22,7 @@ NOTE: If you have a custom wordmark, just upload the wordmark and label it with 
         "https://calendar.wvu.edu/handlers/query.ashx?id=97c857fee08a4e54978cda2e18491d2e&tenant=&site=academic",
         function (response) {$("#cal").append(response.data);}
     );
-&lt;/script&rt;
+&lt;/script&gt;
 </pre>
 
 Make sure the ID in the Javascript is #cal.
