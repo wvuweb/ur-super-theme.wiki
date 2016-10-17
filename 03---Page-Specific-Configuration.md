@@ -57,13 +57,13 @@ Here are the available options:
 
 ## Anywhere Patterns
 
-Some patterns may be used within editable regions. They have <code>Anywhere</code>  modifiers e.g. <code>featurettesAnywhere</code>. Here is a list:
+Some patterns may be used within editable regions. They have <code>Anywhere</code>  modifiers e.g. <code>featurettesAnywhere</code>. Here is a list of available partials:
 
- - ```&lt;r:partial name="custom-patterns/advertsAnywhere" /&rt;```
- - ```&lt;r:partial name="custom-patterns/featurettesAnywhere /&rt;```
- - ```&lt;r:partial name="custom-patterns/profilesAnywhere /&rt;```
+ - ```<r:partial name="custom-patterns/advertsAnywhere" />```
+ - ```<r:partial name="custom-patterns/featurettesAnywhere />```
+ - ```<r:partial name="custom-patterns/profilesAnywhere />```
 
-**Do not use any pattern other than an --anywhere pattern, else your page will blow up and you will need to re-create it.**
+**Do not use any pattern other than an Anywhere pattern, else your page will blow up and you will need to re-create it.**
 
 ## Adding a Calendar Feed
 
