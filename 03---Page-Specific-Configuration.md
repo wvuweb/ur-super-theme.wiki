@@ -28,18 +28,15 @@ Here are the available options:
 
 ```featurettes_id```: The ID of the parent page for advertisements. The child pages use the Advertisements template. 
 
-```calendar_feed_page```: Use this if you want a page-specific calendar feed, as opposed to the sitewide feed (defined in the site settings). This allows you to specify a feed from the WVU Calendar and pull in events using the calendar pattern. This feed will be the default calendar feed whenever you use the ```calendar2``` partial. If you want to set up a feed that will be used on the entire site, use the ```calendar_feed``` attribute in the site settings instead. See Jay Allen to get your own feed. The code will look something like this:
+## Anywhere Patterns
 
-<pre>
-&lt;script type="text/javascript"&gt;
-    ActiveData.Events(
-        "https://calendar.wvu.edu/handlers/query.ashx?id=97c857fee08a4e54978cda2e18491d2e&tenant=&site=academic",
-        function (response) {$("#cal").append(response.data);}
-    );
-&lt;/script&gt;
-</pre>
+Some patterns may be used within editable regions. They have <code>Anywhere</code>  modifiers e.g. <code>featurettesAnywhere</code>. Here is a list:
 
-Make sure the ID in the Javascript is #cal.
+ # ```advertsAnywhere```
+ # ```featurettesAnywhere```
+ # ```profilesAnywhere```
+
+**Do not use any pattern other than an --anywhere pattern, else your page will blow up and you will need to re-create it.**
 
 ## Page Meta
 
