@@ -32,11 +32,15 @@ Here are the available options:
 
 Some patterns may be used within editable regions. They have <code>Anywhere</code>  modifiers e.g. <code>featurettesAnywhere</code>. Here is a list:
 
- # ```advertsAnywhere```
- # ```featurettesAnywhere```
- # ```profilesAnywhere```
+ - ```advertsAnywhere```
+ - ```featurettesAnywhere```
+ - ```profilesAnywhere```
 
 **Do not use any pattern other than an --anywhere pattern, else your page will blow up and you will need to re-create it.**
+
+## Adding a Calendar Feed
+
+To add a calendar feed, follow [these instructions](http://cleanslatecms.wvu.edu/how-to/content-publishing/advanced-editing/snippets/calendar-event-feed).
 
 ## Page Meta
 
