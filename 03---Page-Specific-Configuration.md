@@ -18,6 +18,7 @@ Below is a list of available patterns for each slot. Use these in each page's cu
  - ```anytych4```
  - ```anytychSitewide```
  - ```backpage```
+ - ```big-search```
  - ```featurettes```
  - ```featurettes2```
  - ```hero```
