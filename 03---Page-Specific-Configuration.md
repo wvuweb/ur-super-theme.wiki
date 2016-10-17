@@ -4,9 +4,9 @@ In the custom data for each page, there are 7 “slots,” each designated to ho
 
 Below is a list of available patterns for each slot. Use these in each page's custom data tab in the ```slot_1```, ```slot_2```, etc. fields. The ```frontpage``` template has 7 slots e.g. slot_1 - slot_7. The ```backpage``` template has ```slot_01``` - ```slot_03``` above the main body and ```slot_04``` - ```slot_07``` after. Those with a ```Sitewide``` suffix have editable regions that are shared content.
 
-```hero```: If you just want to use the regular hero, leave this blank. If you want to use the Admin Hero, type ```admin``` (if you don't want to use a hero, just type anything else here e.g. ```false```)
+```hero```: If you just want to use the regular hero, leave this blank. If you don't want to use a hero, just type anything else here e.g. ```false```. If you want to use the Admin Hero want to use the hero with the smaller photo, type ```false```, then in ```slot_01``` type ```adminHero``` or ```hero--small```.
 
-```slot_01``` - ```slot_07```: ```lede```, ```actionHero```, ```actionHeroSitewide```, ```anytych```, ```anytych2```, ```anytych3```, ```anytych4```, ```anytychSitewide```, ```backpage```, ```featurettes```, ```featurettes2```, ```video```, ```videoSitewide```, ```testimonial```, ```profiles```, ```adverts```, ```calendar```, ```calendarManual```, ```quicklinks```, ```quicklinksSitewide```, ```twitter```, ```social```, ```superNav```
+```slot_01``` - ```slot_07```: ```lede```, ```actionHero```, ```actionHeroSitewide```, ```adminHero```, ```anytych```, ```anytych2```, ```anytych3```, ```anytych4```, ```anytychSitewide```, ```backpage```, ```featurettes```, ```featurettes2```, ```hero```, ```hero--small```, ```video```, ```videoSitewide```, ```testimonial```, ```profiles```, ```adverts```, ```calendar```, ```calendarManual```, ```quicklinks```, ```quicklinksSitewide```, ```twitter```, ```social```, ```superNav```
 
 **NOTE:** Do not use a pattern more than once on your page. Certain patterns allow for multiple instances. They are designated with a number at the end in the list above e.g. ```anytych2``` and ```featurettes2```. For example, if you need two anytychs, use ```anytych``` and ```anytych2```.
 
