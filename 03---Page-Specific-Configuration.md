@@ -57,11 +57,11 @@ Here are the available options:
 
 ## Anywhere Patterns
 
-Some patterns may be used within editable regions. They have <code>Anywhere</code>  modifiers e.g. <code>featurettesAnywhere</code>. Here is a list of available partials:
+Some patterns may be used within editable regions. Use the [radius snippet](http://cleanslatecms.wvu.edu/how-to/content-publishing/advanced-editing/snippets/radius-snippet). They have <code>Anywhere</code>  modifiers e.g. <code>featurettesAnywhere</code>. Here is a list of available partials:
 
- - ```<r:partial name="custom-patterns/advertsAnywhere" />```
- - ```<r:partial name="custom-patterns/featurettesAnywhere />```
- - ```<r:partial name="custom-patterns/profilesAnywhere />```
+ - ```<r:partial name="custom-patterns/so-advertsAnywhere" />```
+ - ```<r:partial name="custom-patterns/so-featurettesAnywhere />```
+ - ```<r:partial name="custom-patterns/so-profilesAnywhere />```
 
 **Do not use any pattern other than an Anywhere pattern, else your page will blow up and you will need to re-create it.**
 
