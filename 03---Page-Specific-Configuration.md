@@ -53,7 +53,9 @@ Here are the available options:
 
 ```advertisements_id```: The ID of the parent page for advertisements. The child pages use the Advertisements template.
 
-```featurettes_id```: The ID of the parent page for advertisements. The child pages use the Advertisements template. 
+```featurettes_id```: The ID of the parent page for advertisements. The child pages use the Advertisements template.
+
+```show_profile_photos```: If using a Profile Index template, set to ```false``` if you do not wish to display photos.
 
 ## Anywhere Patterns
 
